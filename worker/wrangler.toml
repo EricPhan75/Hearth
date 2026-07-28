@@ -1,0 +1,10 @@
+name = "hearth-chat"
+main = "hearthChat.worker.js"
+compatibility_date = "2024-11-01"
+
+# Non-secret vars can live here; secrets (LLM_API_KEY) are set with:
+#   npx wrangler secret put LLM_API_KEY
+[vars]
+LLM_API_URL = "https://api.anthropic.com/v1/messages"
+LLM_MODEL = "claude-haiku-4-5-20251001"
+ALLOW_ORIGIN = "*"

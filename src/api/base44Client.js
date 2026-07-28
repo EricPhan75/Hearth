@@ -10,7 +10,7 @@
 
 import { DOCUMENTS } from "@/lib/hearthData";
 
-const CHAT_ENDPOINT = import.meta.env.VITE_CHAT_ENDPOINT || "";
+const CHAT_ENDPOINT = import.meta.env.VITE_CHAT_ENDPOINT || "https://hearth.phandangco1007.workers.dev";
 
 const MOCK_USER = {
   id: "local-user",
